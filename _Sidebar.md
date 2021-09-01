@@ -7,3 +7,4 @@
 **Documentation**
 
 * [Frontend Doc](https://github.com/UoaWDCC/Stick-Insect/wiki/Frontend-Document)
+* [REST API Doc](https://github.com/UoaWDCC/Stick-Insect/wiki/REST-API-Document)
