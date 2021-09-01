@@ -4,9 +4,23 @@
 - Frontend will make requests to these end points to receive necessary responses.
 - Server will provide middlewares to handle requests and send responses for these endpoints.
 
-# Data Format
+# Data Structure
 
-## Round
+The frontend will follow these data structures when communicating with the server
+
+### Game
+
+Data format for "game"
+
+```text
+{
+    rounds, [round]
+    isFirstAttempt, (Boolean)
+}
+
+```
+
+### Round
 
 Data format for "round"
 
@@ -20,28 +34,47 @@ Data format for "round"
 
 ```
 
+### Email
+
+Data format for "email"
+
+```text
+{
+    email, (String)
+}
+
+```
+
 # End Points
 
-## Game Data
+### Game Data
 
 Send game result to the server
 
-### [POST] **_/game_**
+| Method | Endpoint |
+| ------ | -------- |
+| POST | /game|
 
 **_REQUEST BODY_**
 
 
 ```text
 {
-    rounds: [round],
+    game,
+}
+```
+
+**_REQUEST BODY EXAMPLE_**
+
+```text
+{
+    rounds: [round, round, ...],
     isFirstAttempt: true,
 }
 
 ```
 
-**_RESPONSE_**
-
-If successful
+**_RESPONSE_** (If successful)
 
 ```text
 201
@@ -51,9 +84,20 @@ If successful
 
 Save user email so that the user can be notified the outcome of the research
 
-### [POST] **_/email_**
+| Method | Endpoint |
+| ------ | -------- |
+| POST | /email|
 
 **_REQUEST BODY_**
+
+```text
+{
+    email,
+}
+
+```
+
+**_REQUEST BODY EXAMPLE_**
 
 ```text
 {
@@ -62,9 +106,8 @@ Save user email so that the user can be notified the outcome of the research
 
 ```
 
-**_RESPONSE_**
+**_RESPONSE_** (If successful)
 
-If successful
 
 ```text
 201
