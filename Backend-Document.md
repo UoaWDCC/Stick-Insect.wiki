@@ -1,5 +1,5 @@
 # Server
-The Express server will have middlewares to handle end points specified in [REST API Document](someurl).
+The Express server will have middlewares to handle end points specified in [REST API Document](https://github.com/UoaWDCC/Stick-Insect/wiki/Frontend-Document).
 
 ## End point handling
 
