@@ -80,7 +80,7 @@ Send game result to the server
 201
 ```
 
-## Email (Subscription)
+### Email (Subscription)
 
 Save user email so that the user can be notified the outcome of the research
 
