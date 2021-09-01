@@ -1,5 +1,3 @@
-# Frontend Documentation
-
 # Screens
 
 Below are the screens (pages) of our application.
@@ -58,7 +56,7 @@ Below is the user-flow-diagram of our application.
 
 ## Game Data
 
-At the end of a game, frontend (React App) will send the data to the server via http request using REST API format.
+At the end of a game, frontend (React App) will send the game result to the server via http request using REST API format.
 
 ## Email
 
