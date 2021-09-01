@@ -6,4 +6,4 @@
 
 **Documentation**
 
-* [Documentation](https://github.com/UoaWDCC/Stick-Insect/wiki/Documentations)
+* [Frontend Doc](https://github.com/UoaWDCC/Stick-Insect/wiki/Frontend-Document)
