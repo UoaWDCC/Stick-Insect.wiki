@@ -1,1 +1,1 @@
-STINS project by the University of Auckland Web Development Consulting Club
+STINS project by the University of Auckland Web Development & Consulting Club
