@@ -8,4 +8,4 @@
 
 * [Frontend](https://github.com/UoaWDCC/Stick-Insect/wiki/Frontend-Document)
 * [REST API](https://github.com/UoaWDCC/Stick-Insect/wiki/REST-API-Document)
-* [Backend ](https://github.com/UoaWDCC/Stick-Insect/wiki/Backend-Document)
+* [Backend (Server + DB)](https://github.com/UoaWDCC/Stick-Insect/wiki/Backend-Document)
