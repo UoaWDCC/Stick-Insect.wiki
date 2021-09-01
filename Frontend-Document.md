@@ -54,6 +54,8 @@ Below is the user-flow-diagram of our application.
 
 # Frontend - Server Communication
 
+For detailed request/response structure, see [REST API Document](https://github.com/UoaWDCC/Stick-Insect/wiki/REST-API-Document) 
+
 ## Game Data
 
 At the end of a game, frontend (React App) will send the game result to the server via http request using REST API format.
