@@ -36,7 +36,7 @@ In this page, the user can see how he/she performed in the game. It will show th
 
 Below is the user-flow-diagram of our application.
 
-<img src="https://github.com/jekb2019/STINS-image-store/blob/main/flow.png" width="700px"/>
+<img src="https://github.com/jekb2019/STINS-image-store/blob/main/flow.png" width="900px"/>
 
 # Game & Rounds
 
