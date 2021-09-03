@@ -6,6 +6,7 @@
 
 **Documentation**
 
+* [General](https://github.com/UoaWDCC/Stick-Insect/wiki/General-Documentation)
 * [Frontend](https://github.com/UoaWDCC/Stick-Insect/wiki/Frontend-Document)
 * [React Components](https://github.com/UoaWDCC/Stick-Insect/wiki/React-Component-Relationship-Document)
 * [REST API](https://github.com/UoaWDCC/Stick-Insect/wiki/REST-API-Document)
