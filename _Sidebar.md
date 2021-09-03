@@ -1,4 +1,4 @@
-**About**
+**Stick Insects Project**
 
 * [Home](https://github.com/UoaWDCC/Stick-Insect/wiki)
 * [How To Run](https://github.com/UoaWDCC/Stick-Insect/wiki/How-to-run)
