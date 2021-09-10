@@ -10,7 +10,7 @@ This is the first page that is shown to the user when the website is visited. Wh
 
 ### Consent Page
 
-This page asks the user for permission (data collection, etc.). When "I AGREE" is clicked, the user will be redirected to the "Instruction Page". If "NO, TAKE ME AWAY", the user will be alerted and will be redirected to the "Landing Page".
+This page asks the user for permission (data collection, etc.). When "I AGREE" is clicked, the user will be redirected to the "Instruction Page". If "NO, TAKE ME AWAY", the user will be alerted and will be redirected to back to the "Landing Page".
 
 <img src="https://github.com/jekb2019/STINS-image-store/blob/main/consent_page.png" width="400px"/>
 
@@ -28,7 +28,7 @@ On this page, the user will complete ONE game. One game consists of twenty round
 
 ### Results Page
 
-On this page, the user can see how he/she performed in the game. It will show the number of stick insects found and the average time taken. The user can supply an email address if he/she would like to be notified of the outcome of the research.
+On this page, the user can see how he/she performed in the game. It will show the number of stick insects found in total and the average time taken. The user can supply an email address if he/she would like to be notified of the outcome of the research.
 
 <img src="https://github.com/jekb2019/STINS-image-store/blob/main/results_page.png" width="400px"/>
 
@@ -48,9 +48,9 @@ Below describes the user flow of our application.
 
 ### Round
 
-- In a round, the user will be given 15 seconds to spot the stick insect hidden in the background.
+- In a round, the user will be given 15 seconds to spot the stick insect hidden in the background, if 15 seconds has been reached, that round is failed and the next round is started.
 
-- In each round, a stick insect will be located randomly in the background.
+- In each round, a stick insect will be located randomly in the background, both the background image and the stick insect image is randomised.
 
 # Frontend - Server Communication
 
