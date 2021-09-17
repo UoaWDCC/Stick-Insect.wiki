@@ -14,7 +14,7 @@ Data format for "game"
 
 ```text
 {
-    rounds, [round]
+    [round],
     isFirstAttempt, (Boolean)
 }
 
